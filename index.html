@@ -2,14 +2,31 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Notes</title>
+<title>Soki Fukuda &mdash; RL experiment notes</title>
+<meta name="description" content="Small, pre-registered reinforcement learning experiments and reproductions, with code and negative results.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soki Fukuda &mdash; RL experiment notes">
+<meta property="og:description" content="Small, pre-registered reinforcement learning experiments and reproductions, with code and negative results.">
 <link rel="stylesheet" href="style.css"></head><body><main>
 
-<h1>Notes</h1>
-<p>Short write-ups of small ML experiments and study notes on reinforcement learning. Work in progress.</p>
+<h1>Soki Fukuda</h1>
+<p>I run small, careful experiments on reinforcement learning for language models and control: reward design, verifiers, and what individual algorithm components actually buy.
+This site collects the write-ups. <a href="https://github.com/createcentury">GitHub: createcentury</a></p>
+
+<h2>Selected notes</h2>
 <ul class="entries">
-<li><a href="experiment-notes/">ML experiment notes</a></li>
-<li><a href="rl-notes/">RL notes</a></li>
+<li><a href="experiment-notes/2026-12-22/">What do GAE and the PPO clip buy on CartPole?</a> &mdash; 10-seed pre-registered ablation. GAE accounts for most of the gain in final return (median 317 &rarr; 469); the clip cuts ratio drift (0.54 &rarr; 0.04 of samples beyond &plusmn;0.2) without a significant gain in return. One of my predictions was wrong, and the note says so.</li>
+<li><a href="experiment-notes/2026-12-24/">A deliberately flawed verifier in a tiny GRPO run</a> &mdash; does a 0.5B model learn to exploit a lenient answer checker, and what slows that down? Pre-registered, with the crashes documented.</li>
+<li><a href="experiment-notes/2026-12-26/">Replicating the frozen-policy part of HARP/FLUTE</a> &mdash; best-of-N critic selection for driving, 192 route runs. Fail2Drive: driving score +7.09 (95% interval [+1.67, +12.81]). Bench2Drive: no detectable difference. HARP training was not run.</li>
 </ul>
-<footer><p>Work-in-progress notes, not peer reviewed. Code and reproduction records are linked from each note.
+<p><a href="experiment-notes/">All experiment notes</a> &middot; <a href="rl-notes/">RL study notes</a> (a personal learning log, less polished)</p>
+
+<h2>How these notes are written</h2>
+<ul>
+<li>Hypotheses, predictions and decision rules are committed before the run; the analysis script is run once.</li>
+<li>Failed and invalid runs are kept and listed, not dropped.</li>
+<li>Everything is small scale (models up to a few billion parameters, one GPU, few seeds). Each note states what it does not show.</li>
+<li>Code and per-run results are included next to each note.</li>
+</ul>
+<footer><p>Work in progress, not peer reviewed.
 Source: <a href="https://github.com/createcentury/experiment-notes">experiment-notes</a>, <a href="https://github.com/createcentury/rl-notes">rl-notes</a>.</p></footer></main></body></html>
