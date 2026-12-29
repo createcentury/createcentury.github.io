@@ -9,6 +9,7 @@ th,td{border-bottom:1px solid #ddd;padding:.4rem .5rem;text-align:right;vertical
 th{border-bottom:2px solid #999}table.text th,table.text td{text-align:left}
 img{max-width:100%;margin:.6rem 0}.meta,.note{color:#555;font-size:.9rem}li{margin:.25rem 0}
 code{font-size:.9em;background:#f3f3f5;padding:0 .25em;border-radius:3px;overflow-wrap:anywhere}
+pre{overflow-x:auto;font-size:.85rem}
 pre code{display:block;padding:.6rem;overflow-x:auto}a{color:#0b5cad}ul.entries{padding-left:1.1rem}
 footer{margin-top:3rem;color:#555;font-size:.85rem;border-top:1px solid #ddd}.katex-display{overflow-x:auto;overflow-y:hidden}
 @media (max-width:600px){table{display:block;overflow-x:auto}}
